@@ -1955,7 +1955,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 16V"
+		(property "Value" "22uF 25V"
 			(at 224.79 85.0962 0)
 			(effects
 				(font
@@ -2032,6 +2032,9 @@
 				)
 			)
 		)
+		(property "MFT" "Samsung" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CL21A226MAQNNNE" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C398815" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:LMR16010PDDAR")
@@ -2300,7 +2303,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 16V"
 			(at 146.05 71.755 0)
 			(effects
 				(font
@@ -2364,15 +2367,6 @@
 			)
 		)
 		(property "Package" ""
-			(at 142.24 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C108079"
 			(at 142.24 69.85 0)
 			(effects
 				(font
@@ -2449,6 +2443,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R9BB104" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C108079" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2823,15 +2820,6 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." "C16194176"
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C14663"
 			(at 55.88 90.17 0)
 			(effects
@@ -2900,6 +2888,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 55.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R9BB104" (at 55.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C16194176" (at 55.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -2991,15 +2982,6 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." ""
-			(at 83.82 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C89632"
 			(at 83.82 90.17 0)
 			(effects
@@ -3068,6 +3050,8 @@
 				)
 			)
 		)
+		(property "MFT" "Samsung" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CL31B106KBHNNNE" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small")
@@ -3520,7 +3504,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" "50V"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3529,7 +3513,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" "X5R"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3557,15 +3541,6 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "CL10A105KB8NNNC"
-			(at 69.85 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C15849"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3642,6 +3617,9 @@
 				)
 			)
 		)
+		(property "MFT" "Samsung" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CL10A105KB8NNNC" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C92848" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3860,7 +3838,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 16V"
+		(property "Value" "22uF 25V"
 			(at 210.82 85.0962 0)
 			(effects
 				(font
@@ -3937,6 +3915,9 @@
 				)
 			)
 		)
+		(property "MFT" "Samsung" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CL21A226MAQNNNE" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C398815" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -3957,7 +3938,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 16V"
+		(property "Value" "22uF 25V"
 			(at 195.58 85.0962 0)
 			(effects
 				(font
@@ -4034,6 +4015,9 @@
 				)
 			)
 		)
+		(property "MFT" "Samsung" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CL21A226MAQNNNE" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C398815" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:SRN6045TA-150M")

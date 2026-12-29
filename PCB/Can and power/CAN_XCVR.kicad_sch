@@ -1287,7 +1287,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 16V"
 			(at 96.52 109.2138 0)
 			(effects
 				(font
@@ -1351,15 +1351,6 @@
 			)
 		)
 		(property "Package" ""
-			(at 93.98 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C108079"
 			(at 93.98 110.49 0)
 			(effects
 				(font
@@ -1436,6 +1427,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 93.98 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R9BB104" (at 93.98 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C108079" (at 93.98 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Interface_CAN_LIN:TJA1051T-3")
@@ -1735,7 +1729,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF 50V"
+		(property "Value" "0.1uF 16V"
 			(at 78.74 112.395 0)
 			(effects
 				(font
@@ -1799,15 +1793,6 @@
 			)
 		)
 		(property "Package" ""
-			(at 74.93 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C108079"
 			(at 74.93 110.49 0)
 			(effects
 				(font
@@ -1884,6 +1869,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 74.93 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R9BB104" (at 74.93 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C108079" (at 74.93 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")

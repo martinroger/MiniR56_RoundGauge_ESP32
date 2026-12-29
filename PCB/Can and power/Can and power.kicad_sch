@@ -7729,15 +7729,6 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." "C16194176"
-			(at 146.05 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C14663"
 			(at 146.05 168.91 0)
 			(effects
@@ -7822,6 +7813,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 146.05 168.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R9BB104" (at 146.05 168.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C16194176" (at 146.05 168.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x07_Odd_Even")
@@ -8801,6 +8795,8 @@
 				)
 			)
 		)
+		(property "MFT" "ROQANG" (at 125.73 168.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "RVT1H470M0607" (at 125.73 168.91 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:+5V")
