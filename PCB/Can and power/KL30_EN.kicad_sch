@@ -1301,6 +1301,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "C105578" (at 148.59 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1564,6 +1565,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "C137719" (at 123.19 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_name "R_Small_1")
@@ -1662,6 +1664,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "C99782" (at 153.67 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:MMBT2907A")
@@ -1718,7 +1721,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C7420352"
+		(property "LCSC" ""
 			(at 176.53 80.772 0)
 			(effects
 				(font
@@ -1762,6 +1765,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 168.91 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_name "R_Small_1")
@@ -1860,6 +1864,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "C14675" (at 171.45 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:D_Zener_Small")
@@ -1957,6 +1962,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "C668896" (at 153.67 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2136,7 +2142,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Precision Programmable Reference"
+		(property "Description" "SHUNT REFERENCE ADJ 2.495V ±0.5% SOT-23-3"
 			(at 128.27 115.57 0)
 			(effects
 				(font
@@ -2145,7 +2151,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C41283"
+		(property "LCSC" ""
 			(at 128.27 115.57 0)
 			(effects
 				(font
@@ -2189,6 +2195,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 128.27 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_name "R_Small_1")

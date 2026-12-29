@@ -2080,7 +2080,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "60V, 1A Step-Down Converter With 40μA IQ"
+		(property "Description" "BUCK CONVERTER 4.3-60V IN 1A 40uA IQ SO-PowerPAD-8"
 			(at 121.92 102.108 0)
 			(effects
 				(font
@@ -2107,7 +2107,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C183084"
+		(property "LCSC" ""
 			(at 131.826 91.694 0)
 			(effects
 				(font
@@ -2151,6 +2151,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 118.11 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2669,7 +2670,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." ""
+		(property "LCSC alt" "C137719"
 			(at 245.11 82.55 0)
 			(effects
 				(font
@@ -2982,7 +2983,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C89632"
+		(property "LCSC" ""
 			(at 83.82 90.17 0)
 			(effects
 				(font
@@ -3052,6 +3053,7 @@
 		)
 		(property "MFT" "Samsung" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL31B106KBHNNNE" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small")
@@ -3099,7 +3101,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "DIODE SCHOTTKY 60V SMA(DO-214AC)"
+		(property "Description" "DIODE SCHOTTKY 60V 2A SMA(DO-214AC)"
 			(at 153.67 81.28 0)
 			(effects
 				(font
@@ -3126,7 +3128,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C7420363"
+		(property "LCSC" ""
 			(at 156.21 79.7559 90)
 			(effects
 				(font
@@ -3149,6 +3151,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 153.67 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3372,7 +3375,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." ""
+		(property "LCSC alt" "C114634"
 			(at 245.11 96.52 0)
 			(effects
 				(font
@@ -4163,7 +4166,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." "C1330797"
+		(property "LCSC alt" "C1330797"
 			(at 162.56 73.66 0)
 			(effects
 				(font
@@ -4337,5 +4340,6 @@
 				)
 			)
 		)
+		(property "LCSC alt" "C163424" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 )

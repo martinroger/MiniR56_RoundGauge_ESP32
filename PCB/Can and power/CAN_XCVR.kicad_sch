@@ -1478,7 +1478,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-speed CAN transceiver"
+		(property "Description" "CAN FD TRANSCEIVER 5V VCC 3.3V VIO SILENT MODE SOIC-8"
 			(at 151.13 113.03 0)
 			(effects
 				(font
@@ -1505,7 +1505,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C38695"
+		(property "LCSC" ""
 			(at 153.2733 100.33 0)
 			(effects
 				(font
@@ -1546,6 +1546,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 151.13 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -2149,7 +2150,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "ESD DIODE 24VWM 44VC SOT-23"
+		(property "Description" "ESD DIODE DUAL BIDIR CAN BUS 24VWM 44VC SOT-23"
 			(at 204.47 130.81 0)
 			(effects
 				(font
@@ -2158,7 +2159,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C233494"
+		(property "LCSC" ""
 			(at 204.47 130.81 0)
 			(effects
 				(font
@@ -2202,6 +2203,7 @@
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 204.47 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
