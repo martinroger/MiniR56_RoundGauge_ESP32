@@ -5748,7 +5748,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt" "C720079"
+		(property "LCSC alt" ""
 			(at 102.87 147.32 0)
 			(effects
 				(font
@@ -6144,7 +6144,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt" "C2935955"
+		(property "LCSC alt" ""
 			(at 43.18 72.39 0)
 			(effects
 				(font
@@ -7708,7 +7708,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt" "C2935955"
+		(property "LCSC alt" ""
 			(at 43.18 97.79 0)
 			(effects
 				(font
@@ -8853,7 +8853,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt" "C22438134"
+		(property "LCSC alt" ""
 			(at 40.64 130.81 0)
 			(effects
 				(font

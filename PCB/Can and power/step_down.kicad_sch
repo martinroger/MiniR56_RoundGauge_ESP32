@@ -2016,7 +2016,7 @@
 		)
 		(property "MFT" "Samsung Electro-Mechanics" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL21A226MAQNNNE" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C398815" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C86816" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:LMR16010PDDAR")
@@ -2385,7 +2385,7 @@
 		)
 		(property "MFT" "YAGEO" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CC0603KRX7R7BB104" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C14663" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C66501" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3712,7 +3712,7 @@
 		)
 		(property "MFT" "Samsung Electro-Mechanics" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL21A226MAQNNNE" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C398815" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C86816" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -3794,7 +3794,7 @@
 		)
 		(property "MFT" "Samsung Electro-Mechanics" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL21A226MAQNNNE" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C398815" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C86816" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:SRN6045TA-150M")
