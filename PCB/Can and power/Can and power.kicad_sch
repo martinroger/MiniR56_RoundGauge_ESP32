@@ -3503,6 +3503,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text_box "KL30 EN : only enable power if the Vbatt is high enough (13.2on, 12.8 off)\nV IN BUCK : assumes it is a KL15 switched supply"
+		(exclude_from_sim no)
+		(at 175.26 132.08 0)
+		(size 54.61 8.89)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "1d3a54aa-6cec-43c2-9d45-b41afa539e55")
+	)
 	(junction
 		(at 236.22 118.11)
 		(diameter 0)
