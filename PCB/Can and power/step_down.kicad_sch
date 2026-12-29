@@ -1982,26 +1982,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 22uF 25V X5R 0805"
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 222.25 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Samsung"
-			(at 224.79 82.5562 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL21A226MAQNNNE"
-			(at 224.79 82.5562 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2032,7 +2014,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Samsung Electro-Mechanics" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL21A226MAQNNNE" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC alt" "C398815" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
@@ -2089,25 +2071,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LMR16010PDDAR"
-			(at 134.874 94.234 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "TI"
-			(at 111.506 92.456 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
+		(property "LCSC" "C183084"
 			(at 131.826 91.694 0)
 			(effects
 				(font
@@ -2152,6 +2116,8 @@
 			)
 		)
 		(property "LCSC alt" "" (at 118.11 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "TI" (at 118.11 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "LMR16010PDDAR" (at 118.11 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2331,34 +2297,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 0603"
-			(at 142.24 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "YAGEO"
-			(at 142.24 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
-			(at 142.24 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "CAP CER 100nF 16V X7R ±10% 0603"
 			(at 142.24 69.85 0)
 			(effects
 				(font
@@ -2376,7 +2315,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C108079"
 			(at 142.24 69.85 0)
 			(effects
 				(font
@@ -2445,8 +2384,8 @@
 			)
 		)
 		(property "MFT" "YAGEO" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MFT_PN" "CC0603KRX7R9BB104" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C108079" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R7BB104" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C14663" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2634,33 +2573,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 245.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF4302T5E"
-			(at 245.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 245.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" ""
 			(at 245.11 82.55 0)
 			(effects
@@ -2747,6 +2659,8 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 245.11 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF4302T5E" (at 245.11 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -2794,25 +2708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 0603"
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "YAGEO"
+		(property "Description" "CAP CER 100nF 50V X7R ±10% 0603"
 			(at 55.88 90.17 0)
 			(effects
 				(font
@@ -2938,34 +2834,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 10uF 50V X7R 1206"
-			(at 83.82 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Samsung"
-			(at 83.82 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL31B106KBHNNNE"
-			(at 83.82 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "CAP CER 10uF 50V X7R ±10% 1206"
 			(at 83.82 90.17 0)
 			(effects
 				(font
@@ -2983,7 +2852,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C89632"
 			(at 83.82 90.17 0)
 			(effects
 				(font
@@ -3051,7 +2920,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Samsung Electro-Mechanics" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL31B106KBHNNNE" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC alt" "" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
@@ -3110,25 +2979,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "R+O"
-			(at 156.21 79.7559 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SS26"
-			(at 156.21 79.7559 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
+		(property "LCSC" "C7420363"
 			(at 156.21 79.7559 90)
 			(effects
 				(font
@@ -3152,6 +3003,8 @@
 			)
 		)
 		(property "LCSC alt" "" (at 153.67 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "R+O" (at 153.67 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "SS26" (at 153.67 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3339,33 +3192,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 245.11 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF7501T5E"
-			(at 245.11 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 245.11 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" ""
 			(at 245.11 96.52 0)
 			(effects
@@ -3452,6 +3278,8 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 245.11 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF7501T5E" (at 245.11 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -3498,7 +3326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 1uF 50V X5R 0603"
+		(property "Description" "CAP CER 1uF 50V X5R ±10% 0603"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3526,24 +3354,6 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 69.85 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Samsung"
-			(at 69.85 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL10A105KB8NNNC"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3620,7 +3430,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Samsung Electro-Mechanics" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL10A105KB8NNNC" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC alt" "C92848" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
@@ -3868,26 +3678,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 22uF 25V X5R 0805"
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 208.28 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Samsung"
-			(at 210.82 82.5562 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL21A226MAQNNNE"
-			(at 210.82 82.5562 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3918,7 +3710,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Samsung Electro-Mechanics" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL21A226MAQNNNE" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC alt" "C398815" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
@@ -3968,26 +3760,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 22uF 25V X5R 0805"
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 193.04 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Samsung"
-			(at 195.58 82.5562 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL21A226MAQNNNE"
-			(at 195.58 82.5562 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4018,7 +3792,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Samsung Electro-Mechanics" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL21A226MAQNNNE" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "LCSC alt" "C398815" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
@@ -4040,7 +3814,7 @@
 				)
 			)
 		)
-		(property "Value" "SRN6045TA-150M"
+		(property "Value" "15uH 2.8A"
 			(at 172.72 69.85 0)
 			(effects
 				(font
@@ -4068,7 +3842,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "FIXED IND 15uH 2.8A 71mΩ SMD,6x6mm"
+		(property "Description" "FIXED IND 15uH ±20% 2.8A 71mΩ SMD 6x6mm"
 			(at 179.07 77.47 0)
 			(effects
 				(font
@@ -4080,26 +3854,6 @@
 		)
 		(property "Height" "4.5"
 			(at 179.07 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Bourns"
-			(at 179.07 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SRN6045TA-150M"
-			(at 179.07 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4148,15 +3902,6 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
-			(at 162.56 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" ""
 			(at 162.56 73.66 0)
 			(effects
@@ -4166,7 +3911,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt" "C1330797"
+		(property "LCSC alt" ""
 			(at 162.56 73.66 0)
 			(effects
 				(font
@@ -4243,6 +3988,8 @@
 				)
 			)
 		)
+		(property "MFT" "Bourns" (at 162.56 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "SRN6045TA-150M" (at 162.56 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -4299,24 +4046,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 105.41 93.9799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF3902T5E"
-			(at 105.41 93.9799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C23153"
 			(at 105.41 93.9799 0)
 			(effects
@@ -4341,5 +4070,7 @@
 			)
 		)
 		(property "LCSC alt" "C163424" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "UNI-ROYAL" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF3902T5E" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 )

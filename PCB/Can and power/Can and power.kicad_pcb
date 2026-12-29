@@ -261,38 +261,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "LCSC alt" "C22548"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2f68babe-6133-498b-bc10-b8571c179849")
+			(uuid "7ca49f24-079d-4a59-94a5-f24ae7ad594a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "MFT_PN" "0603WAF1001T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "60b2c4d6-b49c-478a-9507-0240a0b0afed")
+			(uuid "6b20b1c3-a481-4606-b687-01a0764b5911")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1001T5E"
+		(property "MFT" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "48cc19c5-a327-4e2e-8a54-de517da9abd0")
+			(uuid "9165c839-f0d4-4379-a236-e979d3ce738b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -302,19 +302,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "852df6e4-23db-4a69-bba0-443f859b79ee")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." "C22548"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8af0fd6a-923d-4670-865b-00383e5baf4e")
 			(effects
 				(font
 					(size 1 1)
@@ -565,38 +552,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "LCSC alt" "C114607"
 			(at 269.332 221.844 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e58b3d3a-93fa-48fd-a691-a232792ad0c9")
+			(uuid "90bbfff7-1107-4528-94f1-f45dbffcb632")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "MFT_PN" "0603WAF1203T5E"
 			(at 269.332 221.844 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "23882025-fc84-4e41-ab27-6af662a83c5a")
+			(uuid "d47bba50-599e-4270-965c-4281e896ee59")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1203T5E"
+		(property "MFT" "UNI-ROYAL"
 			(at 269.332 221.844 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4241e446-c1da-4951-a31f-e1abc037f815")
+			(uuid "bd3d7690-0043-4a97-8cbd-f4e1e820e2df")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -606,19 +593,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "89eed266-8f83-4c75-95e0-8ef3561e899f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." ""
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5944d2cc-1094-4a4b-9a4a-19df996b2ef4")
 			(effects
 				(font
 					(size 1 1)
@@ -870,28 +844,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9d91ed37-c538-44e9-a63e-79a879b82f5c")
+			(uuid "595380d7-714e-4878-a8c2-72f860220641")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1002T5E"
+		(property "MFT_PN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "70e98599-dbc8-44b7-a69a-44e10f0fd1df")
+			(uuid "d36746d3-19c2-4839-b3af-c6a6089f0130")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8b3d13f-821e-424b-8b32-454d5f143095")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1073,38 +1060,48 @@
 				)
 			)
 		)
+		(property "LCSC alt" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd1115e8-da13-4ff8-bf6c-f5dc9e1e422c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "MMBT2907A"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c42778b-6b4e-4a4f-871a-dd4004474d76")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "R+O"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b0f4632-8f8f-4ea5-a261-345d83bfccc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "LCSC" "C7420352"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ae444fa2-cafa-4a03-89f2-9ee558609483")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "R+O"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f625ad8c-8880-4afd-b2c1-a3784fe8f1fe")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "MMBT2907A"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7eca6833-078c-40b7-a030-2a30c60b1112")
 			(effects
 				(font
 					(size 1 1)
@@ -1499,12 +1496,51 @@
 				)
 			)
 		)
-		(property "Description" "CAP ALUM 47uF ±20% 50V SMD"
+		(property "Description" "CAP ALUM 47uF ±20% 50V 105°C SMD 6.3x7.7mm"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "49dade65-97e7-488e-b5cf-fa58aa029971")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC alt" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2f389af8-329a-46a3-82bb-2bd439409907")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "RVT1H470M0607"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6476fbd6-3ce7-453c-88c0-10a970e01f92")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "ROQANG"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "efaedf9c-f71d-46fb-bc74-f0c009b6effc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1518,32 +1554,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "500686b2-850a-479b-be29-88bbf334eba4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "ROQANG"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "82f22333-c011-4c26-9b62-0c7cf31bd64e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RVT1H470M0607"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3b5328b0-9102-4f7d-bc1d-8a8de9305803")
 			(effects
 				(font
 					(size 1 1)
@@ -1993,7 +2003,7 @@
 				)
 			)
 		)
-		(property "Description" "PTC RESET FUSE 30V 500MA 1210"
+		(property "Description" "PTC RESETTABLE FUSE 30V 0.5A HOLD 125°C 1210"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2006,41 +2016,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Bourns"
+		(property "LCSC alt" "C720079"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "23dffc71-bcc6-408f-a149-affe6b794bc1")
+			(uuid "83067f7c-233b-413c-b5f4-ec39c27b10ad")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MF-USHT050KX"
+		(property "MFT_PN" "MF-USHT050KX-2"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9abb7399-b55f-4720-b4b5-25291d449ec3")
+			(uuid "726e9c2c-2f53-4de9-b75b-4de0e8654a0b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "LCSC alt." "C720079"
+		(property "MFT" "Bourns"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "85ec70c9-0cae-491d-8cee-b4f9737a96e3")
+			(uuid "d2ea51e4-d97f-4f7b-a166-04f674745016")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2252,7 +2262,7 @@
 				)
 			)
 		)
-		(property "Value" "SRN6045TA-150M"
+		(property "Value" "15uH 2.8A"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -2276,11 +2286,47 @@
 				)
 			)
 		)
-		(property "Description" "FIXED IND 15uH 2.8A 71mΩ SMD,6x6mm"
+		(property "Description" "FIXED IND 15uH ±20% 2.8A 71mΩ SMD 6x6mm"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "a23bc430-48a7-4da8-87b4-ff0c2debbaaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC alt" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44c2596c-24c6-4ca2-a789-697f9bbcd536")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "SRN6045TA-150M"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94869723-7454-4601-bf58-194f70014f3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "Bourns"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df12bc33-416d-42c4-a109-8350b9b78453")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2294,32 +2340,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f35b93aa-6270-45bf-987d-232b6421855c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Bourns"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9abc3573-99a3-4c70-b553-2ecb81234546")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SRN6045TA-150M"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d10fb1e2-58cd-4687-9efa-19ecb9a9df9b")
 			(effects
 				(font
 					(size 1 1)
@@ -2379,38 +2399,12 @@
 				)
 			)
 		)
-		(property "MPN" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "20d70749-f1b1-4580-9940-ff0fa8abb0c5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "Package" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "02e09b2d-eda5-4f2d-842e-e0659197f512")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." "C1330797"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5b7c619f-8ac2-4c88-8fbb-d21c49b7711a")
 			(effects
 				(font
 					(size 1 1)
@@ -2686,7 +2680,7 @@
 				)
 			)
 		)
-		(property "Description" "CONN HEADER TH 4POS 2mm"
+		(property "Description" "CONN HEADER VERT 1x4 4POS 2.0mm PH TH"
 			(at -3 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2699,41 +2693,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "JST"
+		(property "LCSC alt" "C131334"
 			(at -3 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "655669c4-da9a-4fe4-9013-29f094281f29")
+			(uuid "018c2296-a505-4d9e-b8ee-b8d40c183d80")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "B4B-PH-K(LF)(SN)"
+		(property "MFT_PN" "B4B-PH-K(LF)(SN)"
 			(at -3 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1f6ad518-a545-4922-8f95-8ea04b837432")
+			(uuid "410fa388-11b5-401e-8861-f0699b7092f1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "LCSC alt." "C265289"
+		(property "MFT" "JST"
 			(at -3 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3a14534c-ece7-4935-9af3-5677140d420a")
+			(uuid "1557d4c0-ea47-4ab5-82e9-83a129b55bc5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3318,7 +3312,7 @@
 				)
 			)
 		)
-		(property "Description" "High-speed CAN transceiver"
+		(property "Description" "CAN FD TRANSCEIVER 5V VCC 3.3V VIO SILENT MODE SOIC-8"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3330,28 +3324,38 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "NXP"
-			(at 0 0 270)
-			(unlocked yes)
+		(property "LCSC alt" ""
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2bc40541-a34d-42a1-b26b-7d14f4efa84f")
+			(uuid "4865b346-33a6-4946-b541-6f8a4bb76637")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TJA1051T/3/1J"
-			(at 0 0 270)
-			(unlocked yes)
+		(property "MFT_PN" "TJA1051T/3/1J"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "087e88fd-d2c0-4d5e-98dd-ef85a06d8b80")
+			(uuid "b747c91a-75a4-4a77-bd2e-f307f7516c29")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "NXP"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "217557ad-c536-44ac-84fc-99f092a963ad")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3812,12 +3816,51 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 1uF 50V X5R 0603"
+		(property "Description" "CAP CER 1uF 50V X5R ±10% 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e75795d4-6574-43a0-bda2-01127b4662c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC alt" "C92848"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7613e5c9-5fd9-495b-8a05-eaf382cbc47f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "CL10A105KB8NNNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13d216a3-da4e-4cc0-8e57-04ed1bd3d3d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "Samsung Electro-Mechanics"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfbe9208-61a3-4f26-9de8-f7c654d27e37")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3857,45 +3900,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b941a138-6096-42aa-b270-eb55e3ea086f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "Samsung"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f0bc291e-b2a9-446d-be39-cdd716094ad9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL10A105KB8NNNC"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1d31a419-5633-46f2-95fa-a857f177a5b8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." "C15849"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "15f8a272-c54b-4ff8-862e-cf7b00db95e7")
 			(effects
 				(font
 					(size 1 1)
@@ -4134,7 +4138,7 @@
 				)
 			)
 		)
-		(property "Description" "LED ORANGE WATER CLEAR 0603 SMD"
+		(property "Description" "LED ORANGE 605nm WATER CLEAR 0603"
 			(at 298.796 196.444 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4146,38 +4150,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "LCSC alt" ""
 			(at 298.796 196.444 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ea75544-f364-4abc-ba57-057d10d64188")
+			(uuid "2e2620d1-8756-4344-b2c9-2030b599fceb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Lite-On"
+		(property "MFT_PN" "LTST-C190KFKT"
 			(at 298.796 196.444 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ac619de-3606-4d37-8742-f7184711f891")
+			(uuid "994f30d7-3fff-441a-a16d-fde91b090a7e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LTST-C190KFKT"
+		(property "MFT" "LITEON"
 			(at 298.796 196.444 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3c09a22f-d9a8-45ad-bca4-4089f26368fc")
+			(uuid "a8573e71-16ea-41f6-941e-7f8ce54b0665")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4187,19 +4191,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "490b986c-77d2-4056-8aea-24a49d0e913f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." "C157740"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2f2741e3-0544-4db1-95fd-c8724e2b2ec1")
 			(effects
 				(font
 					(size 1 1)
@@ -4489,7 +4480,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 22uF 25V X5R 0805"
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4502,28 +4493,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung"
+		(property "LCSC alt" "C398815"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "12a0d2b5-9767-4593-8d9b-33877c7d0387")
+			(uuid "d7d95c76-f3a8-421d-9775-e18e4985d4bf")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL21A226MAQNNNE"
+		(property "MFT_PN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0a44a9fe-6906-4a7d-ae44-0b3f9c483ba4")
+			(uuid "40e89cda-0c9c-47db-a16a-44059712d58e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68ea07b2-ce28-437f-b9af-31a5f0a72caf")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4694,12 +4698,51 @@
 				)
 			)
 		)
-		(property "Description" "DIODE SCHOTTKY 40V SMA(DO-214AC)"
+		(property "Description" "DIODE SCHOTTKY 40V 3A SMA(DO-214AC)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "61db8579-09e5-45b7-87db-0d46c0d7ba27")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC alt" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c8ca5b2-cb49-4bb3-b4c0-12885c092d0f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "SS34"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16754d9e-fd0c-4ca9-8775-1790b3c1b286")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "MDD"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37c76d3e-acd0-4586-a22a-60c8738a6a53")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4713,32 +4756,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "83d98c35-5ad3-4a1b-a603-bd10a3448bf5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "MDD"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "652fddab-ecd7-4160-baea-98a877d52f0a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SS34"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ac1f19f6-720f-49e2-8213-ca78e77ab601")
 			(effects
 				(font
 					(size 1 1)
@@ -5029,7 +5046,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 22uF 25V X5R 0805"
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5042,28 +5059,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung"
+		(property "LCSC alt" "C398815"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f3bb8037-de0a-40fb-9dc1-5e76d50bcca3")
+			(uuid "4a9d6f80-a4c6-4d52-ba2a-2c8d5001b34f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL21A226MAQNNNE"
+		(property "MFT_PN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4ac45f45-c02c-4a2e-ad28-4fe2bc8f09d9")
+			(uuid "58cabf36-bd04-4991-8ff0-ea4b6de5ad98")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5797b9fe-78ea-4b5a-bc25-daf2d4a609d5")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5234,12 +5264,51 @@
 				)
 			)
 		)
-		(property "Description" "TVS DIODE 26VWM 42.1VC DO-214AA(SMB)"
+		(property "Description" "TVS DIODE UNIDIR 26VWM 42.1VC 600W DO-214AA(SMB)"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6807be56-511f-4d8d-a6d6-55dc111fe047")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC alt" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15dc52be-c3f5-4f71-8a92-c83872f71ae5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "SMBJ26A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51461fc9-edf0-4dd0-ac8a-eabfc6fb62ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "R+O"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf5e663c-3150-4203-8410-caed27f27e46")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5253,45 +5322,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "369bc199-be11-4507-88d1-9229a3103cc6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." "C123820"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6c08e877-310b-4d3c-91e6-2326ad1c9e7a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "R+O"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f49ae6fa-b95e-48be-a064-f96e407ee8f1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SMBJ26A"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "db05c699-6fb0-494f-ac4b-d2e358dfbc7d")
 			(effects
 				(font
 					(size 1 1)
@@ -5660,28 +5690,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" "C163424"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c5d76155-d81d-45d4-b9f8-3d45f612177c")
+			(uuid "89df6d0d-8d3e-4a76-818c-52b0b1a7ba06")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF3902T5E"
+		(property "MFT_PN" "0603WAF3902T5E"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8a323948-f2f1-4fd8-b844-231440d259a3")
+			(uuid "d884029c-df04-4730-b96a-b96deed7bfd1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75282666-6abf-456d-bef8-df9c9001e15c")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5852,7 +5895,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 0603"
+		(property "Description" "CAP CER 100nF 16V X7R ±10% 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5865,41 +5908,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "YAGEO"
+		(property "LCSC alt" "C14663"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "baa3fcf4-f6df-4ae1-81aa-28f040c6c737")
+			(uuid "d2a28c00-97c7-470e-ae5c-266a70ff081a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
+		(property "MFT_PN" "CC0603KRX7R7BB104"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f88fed9e-e48e-42cf-89a7-0c9efd28a359")
+			(uuid "0711e5c8-431c-4231-a671-d6a23c6a5baa")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MFT" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "72f9bd3f-cb35-4694-a3d7-e05d6e379d07")
+			(uuid "378216ca-233b-40f5-8c77-6790f3e7bd5f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5917,20 +5960,7 @@
 				)
 			)
 		)
-		(property "LCSC alt." "C108079"
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "869b1167-95fc-4af5-b2b0-a05274ec9f02")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C108079"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6161,7 +6191,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 22uF 25V X5R 0805"
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6174,28 +6204,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung"
+		(property "LCSC alt" "C398815"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "216c186a-7932-4e44-8473-dc55c2419886")
+			(uuid "ad1d429d-fc0f-4234-b31b-9fa85f42c57b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL21A226MAQNNNE"
+		(property "MFT_PN" "CL21A226MAQNNNE"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0c9f316f-7cfc-4023-aa08-e777880cd61b")
+			(uuid "a78c9e75-1a7d-46b5-a4cc-3765c2d73198")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "Samsung Electro-Mechanics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10b55206-4c0c-45c8-b9e2-76c73ab76d2d")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6379,28 +6422,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "77bf5ce0-61b1-454a-8290-a2de121d653c")
+			(uuid "7778aede-5867-4089-b8de-df93ce97aedb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1002T5E"
+		(property "MFT_PN" "0603WAF1002T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "624e87c8-06f9-4fae-b387-a89a6e50790a")
+			(uuid "7c10d7d8-f355-4f77-9069-f133f206a8c5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ff951f8-00df-4e9b-8217-479694f3aa4d")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6583,38 +6639,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "LCSC alt" ""
 			(at 275.936 221.844 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d617d1a1-20b2-46b7-998f-378919e8c1cd")
+			(uuid "d70544bc-a663-4fc1-9040-54e2090973ab")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "MFT_PN" "0603WAF2202T5E"
 			(at 275.936 221.844 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4d451ddf-9f0a-4994-99f1-9388024d62d8")
+			(uuid "9f7f7589-93e7-49f8-a14b-d28edfcc91b8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF2202T5E"
+		(property "MFT" "UNI-ROYAL"
 			(at 275.936 221.844 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6afce63a-7408-4717-a742-e26e461c9556")
+			(uuid "1c540620-93d6-42e8-b15f-9503a719e49d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6624,19 +6680,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "fb26f32c-455e-4be3-a4eb-caca2900c71c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." ""
-			(at 0 0 270)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "aec99621-46f2-432d-88b1-726e8e3755d9")
 			(effects
 				(font
 					(size 1 1)
@@ -6888,28 +6931,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" ""
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5d6a40ae-d87f-40e3-9418-f803f6504a9b")
+			(uuid "584d56fb-168f-4c52-b689-5d8340dc9795")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1002T5E"
+		(property "MFT_PN" "0603WAF1002T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8f2319d2-2ef9-4537-8f82-befed7293a2e")
+			(uuid "38786731-0003-4ecd-a04d-de4e096a932a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "906402f8-c945-4c96-b875-7ec7283cd153")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7067,7 +7123,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C668896.html"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7080,7 +7136,7 @@
 				)
 			)
 		)
-		(property "Description" "DIODE ZENER 18V 350mW SOD-123"
+		(property "Description" "DIODE ZENER 18V 500mW SOD-123"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7093,38 +7149,51 @@
 				)
 			)
 		)
-		(property "LCSC" "C19077414"
+		(property "LCSC alt" "C467525"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e43b3de5-aaf0-4323-8fc7-0f40e5d17996")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "BZT52C18-TP"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7976748a-f986-4ba7-928e-0e36d53dc49b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "MCC"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f07c1a4-2f21-4c11-988a-ac52ad90d6dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC" "C668896"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f6bcb059-5c11-4e6a-9ffe-f0d9b9872a5e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "R+O"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ae855b5a-7125-4d1b-9943-c3ced8d68760")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "BZT52C18"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fc7a61fb-9405-4b9e-9a27-87cdd9f8a161")
 			(effects
 				(font
 					(size 1 1)
@@ -7438,41 +7507,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" "C114634"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7a1d01ab-d5c1-4220-aa77-bfafbf628ab7")
+			(uuid "12e4b74a-5bb8-4e90-bfa1-c840cfe3ee2d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF7501T5E"
+		(property "MFT_PN" "0603WAF7501T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "85f43e31-4b71-472c-8921-3b36ed4a9348")
+			(uuid "de2d7270-bc63-488f-ad8f-eaaa245deaa7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MFT" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bcb2ee71-f5dd-459c-b812-8372dc3cb672")
+			(uuid "c0518d7a-ead2-48aa-b342-ef289f57ca7f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7483,19 +7552,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2eaa4e49-6233-4a01-a6f5-cb008f59b2f6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3b5664c3-976e-4b0b-b9d5-1e3b43665aa4")
 			(effects
 				(font
 					(size 1 1)
@@ -7734,7 +7790,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 0603"
+		(property "Description" "CAP CER 100nF 16V X7R ±10% 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7747,41 +7803,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "YAGEO"
+		(property "LCSC alt" "C14663"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aead1ecf-aac0-497e-aa3b-8bcf546e1cb2")
+			(uuid "9dc22af1-58f6-4d0f-94fa-c3f95b22931c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
+		(property "MFT_PN" "CC0603KRX7R7BB104"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "350bbee6-a957-4c6e-9c63-a7990265946c")
+			(uuid "f5fe9e0d-2396-4a52-b3cc-3a435659f634")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MFT" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1a2e265f-c88d-4e43-8016-f949d91cc450")
+			(uuid "293db8f8-d0db-49f2-ba91-91e56c9db576")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7799,20 +7855,7 @@
 				)
 			)
 		)
-		(property "LCSC alt." "C108079"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "896dc14f-a5ef-4a58-9da8-7619af54f195")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C108079"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8043,7 +8086,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 0603"
+		(property "Description" "CAP CER 100nF 16V X7R ±10% 0603"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8056,41 +8099,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "YAGEO"
+		(property "LCSC alt" "C14663"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e7903d81-2ad7-424f-85bd-ba5efc395414")
+			(uuid "f83fe797-f0db-4744-84a7-a99a68f8b0d1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
+		(property "MFT_PN" "CC0603KRX7R7BB104"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0d5ddbc2-43f1-4ffd-8a65-b563922c46c1")
+			(uuid "865be893-da3f-447e-a49c-690da24598dd")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MFT" "YAGEO"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3d2dd57a-40d3-4a55-af4f-6023465f294f")
+			(uuid "28093c3d-7eda-4de5-a2b0-ceaaed4cb056")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8108,20 +8151,7 @@
 				)
 			)
 		)
-		(property "LCSC alt." "C108079"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dc7b93db-3613-4cc6-bb4c-96dcf8231beb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C108079"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8365,28 +8395,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" "C99782"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "12161c14-f71f-4654-bd88-8005cf6d9c44")
+			(uuid "ccb5fbdc-43af-42f8-95c5-a215b4f1d501")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF4701T5E"
+		(property "MFT_PN" "0603WAF4701T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b6b86f0-cf7b-42e2-a637-f2e751677446")
+			(uuid "6f796c0f-ff4d-4958-a551-24921b76dc80")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e93b4b35-472e-4429-ae53-15e9e0f9bb15")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8556,11 +8599,47 @@
 				)
 			)
 		)
-		(property "Description" "ESD DIODE 24VWM 44VC SOT-23"
+		(property "Description" "ESD DIODE DUAL BIDIR CAN BUS 24VWM 44VC 350W SOT-23"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7c277010-2468-448d-b6c6-3c0011038aa1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC alt" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7c61703-512a-4973-93b4-014cb1ffcc69")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "SZNUP2105LT1G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6381489-1042-4f63-90b0-61b6ec55668f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "onsemi"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e23d25e-3f63-40d6-ad11-e071ab017ab7")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8574,32 +8653,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "66303f3e-635b-4866-af97-ff8b6ff83e6f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "onsemi"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e4b5d5e4-4581-4289-927b-d73a213f61ce")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SZNUP2105LT1G"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "17e12f92-ee79-4bd0-aa1d-e39a522d92d8")
 			(effects
 				(font
 					(size 1 1)
@@ -8995,7 +9048,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 10uF 50V X7R 1206"
+		(property "Description" "CAP CER 10uF 50V X7R ±10% 1206"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9008,41 +9061,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Samsung"
+		(property "LCSC alt" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cf011840-64be-437f-bc9d-2bd32f136466")
+			(uuid "52ffe194-11cf-4aaa-a983-91b411f718be")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL31B106KBHNNNE"
+		(property "MFT_PN" "CL31B106KBHNNNE"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6bcf06b3-d462-47d1-811a-c98c183fcf23")
+			(uuid "2de4029d-e1be-423b-966d-ab8ebbe983d2")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MFT" "Samsung Electro-Mechanics"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4e44e2a-eacd-401d-9bd1-84da1e83010f")
+			(uuid "8da35805-82d9-43af-84e9-69b793549888")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9053,19 +9106,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "39ae77f2-b444-476c-bd94-f6f65f47185c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." ""
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "08158793-3acf-4416-a9e3-0792213d79dc")
 			(effects
 				(font
 					(size 1 1)
@@ -9317,28 +9357,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" "C137719"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c22dfd70-d336-40e1-a2dc-8e96fbef0d6f")
+			(uuid "161fd733-ac55-4e70-bf46-b479a9c6209f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF4302T5E"
+		(property "MFT_PN" "0603WAF4302T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7d29598c-ab7a-4f63-899f-4f3f404baba6")
+			(uuid "8ca77a77-efd0-432d-b580-5e16fece3618")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8e99741-28fe-4da7-b69d-f5a16497b70d")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9509,7 +9562,7 @@
 				)
 			)
 		)
-		(property "Description" "FERRITE BEAD 120Ω 0805 1LN"
+		(property "Description" "FERRITE BEAD 120Ω@100MHz 3A 30mΩ 0805"
 			(at 269.84 229.464 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9521,39 +9574,38 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "MURATA"
+		(property "LCSC alt" ""
 			(at 269.84 229.464 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2701c281-a538-49b4-8443-e9ff978153d2")
+			(uuid "3536624d-da86-4be7-b4cc-45d84ed1d85d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BLM21PG121SN1D"
+		(property "MFT_PN" "BLM21PG121SN1D"
 			(at 269.84 229.464 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8ba92260-cfb4-44fb-8af5-4c7d494e1f24")
+			(uuid "c91cd393-9014-48af-944e-9b72627e3030")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "LCSC alt." ""
-			(at 0 0 90)
-			(unlocked yes)
+		(property "MFT" "Murata"
+			(at 269.84 229.464 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "422f0c27-6efc-4cf5-9c68-c95eca3ed190")
+			(uuid "3cf44fbb-d87a-4a5e-844f-972e21bfbd9e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9802,41 +9854,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" "C137719"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1ab3f1c3-409d-48d6-b158-32df5207bd6c")
+			(uuid "6beeaac3-e0f1-4e2b-8443-ecb448cd3612")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF4302T5E"
+		(property "MFT_PN" "0603WAF4302T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "506e009d-4a01-487c-b6fc-786bc8170de0")
+			(uuid "7775c20b-18b2-439a-99b1-520bc74050a5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MFT" "UNI-ROYAL"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "651eff38-77d6-416b-8196-c7ec8d96c61f")
+			(uuid "17845d04-8a84-4825-b3ef-f5bcbd02ed3d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9847,19 +9899,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c02ae3d3-c3b8-427b-969e-04fe547eedd1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b2633e97-318d-4dbc-9c83-ddcae432730d")
 			(effects
 				(font
 					(size 1 1)
@@ -10110,38 +10149,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "LCSC alt" "C22548"
 			(at 292.192 192.888 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8c87b0bd-14f4-4fd8-bd14-e71f31ef04b2")
+			(uuid "63a02dd1-af50-40cb-b23c-5b3e15beaf39")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "MFT_PN" "0603WAF1001T5E"
 			(at 292.192 192.888 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5352697d-f522-4329-bbbe-987a1112ab69")
+			(uuid "a83b91c0-640e-4c5b-98b6-15d70563618c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1001T5E"
+		(property "MFT" "UNI-ROYAL"
 			(at 292.192 192.888 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b5676e14-068e-4fd8-b6fe-9393576c9149")
+			(uuid "5961e697-59ac-46fe-8256-dea24661fbee")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10151,19 +10190,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e2cca5e9-4390-41bc-a46e-92f871f9c9a4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." "C22548"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "048a8a4f-4448-4f67-90f6-08127206cfce")
 			(effects
 				(font
 					(size 1 1)
@@ -10402,7 +10428,7 @@
 				)
 			)
 		)
-		(property "Description" "DIODE SCHOTTKY 60V SMA(DO-214AC)"
+		(property "Description" "DIODE SCHOTTKY 60V 2A SMA(DO-214AC)"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10415,28 +10441,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "R+O"
+		(property "LCSC alt" ""
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ba3ca3bf-a879-4d72-97b7-44887b60afc0")
+			(uuid "76a4a3f9-2b72-4dbd-ad3d-e46d78229505")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "SS26"
+		(property "MFT_PN" "SS26"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b646680b-c15a-4276-b8d1-49a277f9a9ba")
+			(uuid "099bbace-2d08-412c-87f9-2422e446ab43")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "R+O"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d594f43-b064-4d0d-894d-7f43b778d2de")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10737,7 +10776,7 @@
 				)
 			)
 		)
-		(property "Description" "60V, 1A Step-Down Converter With 40μA IQ"
+		(property "Description" "BUCK CONVERTER 4.3-60V IN 1A 40uA IQ SO-PowerPAD-8"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10750,28 +10789,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LMR16010PDDAR"
+		(property "LCSC alt" ""
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "06165ce6-d9b3-4538-a10c-a0deaccc98ea")
+			(uuid "f26f3390-68c8-439b-a2c6-6248e5545c2b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Name" "TI"
+		(property "MFT_PN" "LMR16010PDDAR"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e453227c-24c3-47e2-9a97-19e30f679ea8")
+			(uuid "ac32cc34-f8ca-4ed4-a07a-e77a5d155d1a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "TI"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70d6e928-0bf3-4ca4-952f-9840ced91cd9")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11378,7 +11430,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 0603"
+		(property "Description" "CAP CER 100nF 50V X7R ±10% 0603"
 			(at 23.744 251.684 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11390,39 +11442,38 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "YAGEO"
+		(property "LCSC alt" "C16194176"
 			(at 23.744 251.684 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2814cb60-ebfb-4516-b5fa-45a691a88a3f")
+			(uuid "1e6e8d04-51e8-4c91-a7fe-d1f4a2802717")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
+		(property "MFT_PN" "CC0603KRX7R9BB104"
 			(at 23.744 251.684 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6424393-7282-4a6f-aff1-0cb45f954414")
+			(uuid "25965db4-c97a-4f44-bedc-245fb931c95f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "LCSC alt." "C16194176"
-			(at 0 0 270)
-			(unlocked yes)
+		(property "MFT" "YAGEO"
+			(at 23.744 251.684 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "950ef906-b489-46e9-b92d-4ae729a3dca8")
+			(uuid "64cf1f4c-04e0-42c1-bda6-747e85f7718d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11671,28 +11722,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" "C105578"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "447f60b0-7fbd-4703-995d-713e51533cf9")
+			(uuid "5696d717-bc39-4409-a46b-bebc0f2e2376")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1004T5E"
+		(property "MFT_PN" "0603WAF1004T5E"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ae01fe4e-936b-408d-9012-a8bc73a4654d")
+			(uuid "53e15c9d-0085-47be-9366-29484c791ceb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e836775-334d-40a8-a526-d23729b8c0ef")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11876,28 +11940,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" "C14675"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9eeea247-9b7a-4ee1-9813-50255bbb0ee5")
+			(uuid "c478840f-12c1-496c-ac7a-55796be8067f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1003T5E"
+		(property "MFT_PN" "0603WAF1003T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "614edf0c-face-4df5-80a7-3bc7306aa2e4")
+			(uuid "180e01fa-78bc-496f-a6bb-f12c739538bf")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "071407e0-d292-4f99-9441-d7a3fcbddd2b")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12068,7 +12145,7 @@
 				)
 			)
 		)
-		(property "Description" "LED ORANGE WATER CLEAR 0603 SMD"
+		(property "Description" "LED ORANGE 605nm WATER CLEAR 0603"
 			(at 298.796 192.888 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12080,38 +12157,38 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "LCSC alt" ""
 			(at 298.796 192.888 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "614c22fd-179b-4416-8efb-13626a293409")
+			(uuid "3d4bd352-7036-495e-8223-ec215520a147")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Name" "Lite-On"
+		(property "MFT_PN" "LTST-C190KFKT"
 			(at 298.796 192.888 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fc86191d-23be-4bb7-a4ce-be5a5867ab73")
+			(uuid "96779970-6a89-4ca2-adf1-c644aef82cb2")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LTST-C190KFKT"
+		(property "MFT" "LITEON"
 			(at 298.796 192.888 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3cd61c86-808e-4668-a9b8-3d1ce172d646")
+			(uuid "e8e02680-39a3-473c-926b-bf968f18c1f2")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12121,19 +12198,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "47f3ef3d-430e-4037-aacc-16f6385ecc6f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "LCSC alt." "C157740"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9986deca-f654-41d4-820e-4971c7c8dfe1")
 			(effects
 				(font
 					(size 1 1)
@@ -12436,28 +12500,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
+		(property "LCSC alt" ""
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7ae8d502-35dc-4ae4-affb-d47011dfe932")
+			(uuid "a78917b0-21f5-46fd-b306-abca892d6756")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "0603WAF1002T5E"
+		(property "MFT_PN" "0603WAF1002T5E"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9705618a-4c03-4ef6-9e34-c454d9c396b9")
+			(uuid "e9220a34-73be-4da7-959a-fade2a1e19b9")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "UNI-ROYAL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5382df5-9a28-40fa-9f61-3cd3948acc53")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12628,7 +12705,7 @@
 				)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 0603"
+		(property "Description" "CAP CER 100nF 50V X7R ±10% 0603"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12641,41 +12718,41 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
+		(property "LCSC alt" "C16194176"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ce30033f-a622-49a1-8d1c-e05d20acc97c")
+			(uuid "57cfc780-a267-4296-b3e3-05c22be81b03")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Manufacturer_Name" "YAGEO"
+		(property "MFT_PN" "CC0603KRX7R9BB104"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6703c345-286d-4f2d-b921-724fbdf44ee0")
+			(uuid "6c45415e-032a-4221-b35d-2f036766a791")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "LCSC alt." "C16194176"
+		(property "MFT" "YAGEO"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "458dd7ab-f29a-4f5e-b8cf-e6230fdcf695")
+			(uuid "e2f474db-2e6d-4993-a7a7-f0ec80dfc20d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12910,11 +12987,47 @@
 				)
 			)
 		)
-		(property "Description" "Precision Programmable Reference"
+		(property "Description" "SHUNT REFERENCE ADJ 2.495V ±0.5% SOT-23-3"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "575f0338-60af-40f4-bfcc-0ec383212834")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC alt" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9dea7df7-1144-4429-b142-7b1720c99dde")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT_PN" "TL431BIDBZR"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e509d36-a21f-4350-95fc-b48e994688d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MFT" "TI"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bb09132-5763-4189-9632-94484ad46613")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12928,32 +13041,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c4fa96f5-a36c-484c-9c2c-05b588a9de33")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Name" "TI"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "39a04193-dd2e-4b37-9f39-fc2b4e1e12bc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TL431BIDBZR"
-			(at 0 0 90)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e9cc9537-df9f-4d29-91a1-601ec4fad4cb")
 			(effects
 				(font
 					(size 1 1)
@@ -13338,7 +13425,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/61300811121.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C492407.html"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -13352,7 +13439,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "CONN HEADER 8POS 2.54mm SINGLE ROW TH"
+		(property "Description" "CONN HEADER VERT 1x8 8POS 2.54mm TH"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -13366,43 +13453,43 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Name" "Würth Elektronik"
-			(at 0 0 180)
+		(property "LCSC alt" ""
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "2b265257-f9a1-4920-97ac-dc1ec927f40c")
+			(uuid "bffb18a2-a7b8-47e5-96af-372150d112cc")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Part_Number" "61300811121"
-			(at 0 0 180)
+		(property "MFT_PN" "PZ254V-11-08P"
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "bfded474-3af7-402d-bc75-659425ee0825")
+			(uuid "2c7e1b5e-99a6-4d48-9a93-6a1e75c4eb2c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "LCSC alt." "C492407"
-			(at 0 0 180)
+		(property "MFT" "XFCN"
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "9c76c0be-2568-457a-aebd-59577685c7c4")
+			(uuid "53848880-6fce-4071-b661-e0f0e98f8651")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -13865,7 +13952,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "CONN HDR 20POS 0.05 GOLD PCB"
+		(property "Description" "CONN SOCKET VERT 2x10 20POS 1.27mm TH GOLD"
 			(at 0 0 38.5)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -13879,43 +13966,43 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Name" "Sullins Connector Solutions"
-			(at 0 0 218.5)
+		(property "LCSC alt" "C22438134"
+			(at 0 0 38.5)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "3e994b32-bcef-4c1c-b049-6303fd6d707c")
+			(uuid "ad4e699f-3723-4c19-86d3-e251334f5142")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LPPB102CFFN-RC"
-			(at 0 0 218.5)
+		(property "MFT_PN" "LPPB102CFFN-RC"
+			(at 0 0 38.5)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1465b0dc-c8b0-43f5-9aef-926b69f810f9")
+			(uuid "1aa78511-d89a-4452-b423-917d42914606")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "LCSC alt." "C22438134"
-			(at 0 0 218.5)
+		(property "MFT" "Sullins"
+			(at 0 0 38.5)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "7cca767d-32ca-4970-aa48-13c0792a7b30")
+			(uuid "ca6399a8-78cd-4ab1-b8ff-013067c5701f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -14711,7 +14798,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 14POS 1.27MM"
+		(property "Description" "CONN HEADER VERT 2x7 14POS 1.27mm TH"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -14725,43 +14812,43 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Name" "Amphenol ICC"
-			(at 0 0 270)
+		(property "LCSC alt" "C2935955"
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "45a30a8c-f9fd-45a4-aa75-ea6ff1b9adcf")
+			(uuid "5aed2d62-5aa8-441d-9dce-e84f0f89f7cf")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Part_Number" "20021111-00014T4LF"
-			(at 0 0 270)
+		(property "MFT_PN" "20021111-00014T4LF"
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "8c457857-7675-47de-86f9-934bdefda8ac")
+			(uuid "73db3b5b-29ce-421d-a079-b0c2dd24f98b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "LCSC alt." "C2935955"
-			(at 0 0 270)
+		(property "MFT" "Amphenol"
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "1d3c5399-25fd-4d6c-bef6-dd8f01bdc178")
+			(uuid "6fde60c6-40ef-491c-95ff-e3fcf6450695")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -15843,7 +15930,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 14POS 1.27MM"
+		(property "Description" "CONN HEADER VERT 2x7 14POS 1.27mm TH"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -15857,43 +15944,43 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Name" "Amphenol ICC"
-			(at 0 0 270)
+		(property "LCSC alt" "C2935955"
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "e73fcc8e-9a16-45eb-bc33-7718207a983d")
+			(uuid "0a33b269-463f-489e-8342-4da94ead3dc2")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer_Part_Number" "20021111-00014T4LF"
-			(at 0 0 270)
+		(property "MFT_PN" "20021111-00014T4LF"
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "23203c56-26a1-49a2-a60a-511a889c276d")
+			(uuid "6ccf2bc5-2add-43f7-850e-d44f6142f15c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
-		(property "LCSC alt." "C2935955"
-			(at 0 0 270)
+		(property "MFT" "Amphenol"
+			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "cdb8079a-cf74-4ce9-8380-b1001ec8bcd5")
+			(uuid "ffeb359c-b831-4e03-83e2-63968739805c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)

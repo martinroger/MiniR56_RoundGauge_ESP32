@@ -1260,24 +1260,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 148.59 142.24 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF1004T5E"
-			(at 148.59 142.24 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C22935"
 			(at 148.59 142.24 90)
 			(effects
@@ -1302,6 +1284,8 @@
 			)
 		)
 		(property "LCSC alt" "C105578" (at 148.59 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "UNI-ROYAL" (at 148.59 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF1004T5E" (at 148.59 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1425,24 +1409,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 156.21 81.2799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF1002T5E"
-			(at 156.21 81.2799 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C25804"
 			(at 156.21 81.2799 0)
 			(effects
@@ -1466,6 +1432,9 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 153.67 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF1002T5E" (at 153.67 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "" (at 153.67 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_name "R_Small_1")
@@ -1523,25 +1492,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 125.73 109.2199 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF4302T5E"
-			(at 123.19 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C23172"
 			(at 125.73 105.4099 0)
 			(effects
@@ -1566,6 +1516,8 @@
 			)
 		)
 		(property "LCSC alt" "C137719" (at 123.19 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "UNI-ROYAL" (at 123.19 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF4302T5E" (at 123.19 106.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_name "R_Small_1")
@@ -1623,24 +1575,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 156.21 95.2499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF4701T5E"
-			(at 156.21 95.2499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C23162"
 			(at 156.21 95.2499 0)
 			(effects
@@ -1665,6 +1599,8 @@
 			)
 		)
 		(property "LCSC alt" "C99782" (at 153.67 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "UNI-ROYAL" (at 153.67 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF4701T5E" (at 153.67 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:MMBT2907A")
@@ -1721,26 +1657,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C7420352"
 			(at 176.53 80.772 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "R+O"
-			(at 173.99 91.4401 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "MMBT2907A"
-			(at 173.99 91.4401 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1766,6 +1684,8 @@
 			)
 		)
 		(property "LCSC alt" "" (at 168.91 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "R+O" (at 168.91 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "MMBT2907A" (at 168.91 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_name "R_Small_1")
@@ -1823,24 +1743,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 173.99 110.4899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF1003T5E"
-			(at 173.99 110.4899 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C25803"
 			(at 173.99 110.4899 0)
 			(effects
@@ -1865,6 +1767,8 @@
 			)
 		)
 		(property "LCSC alt" "C14675" (at 171.45 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "UNI-ROYAL" (at 171.45 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF1003T5E" (at 171.45 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:D_Zener_Small")
@@ -1903,7 +1807,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C668896.html"
 			(at 153.67 113.03 90)
 			(effects
 				(font
@@ -1912,7 +1816,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "DIODE ZENER 18V 350mW SOD-123"
+		(property "Description" "DIODE ZENER 18V 500mW SOD-123"
 			(at 153.67 113.03 0)
 			(effects
 				(font
@@ -1921,26 +1825,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077414"
+		(property "LCSC" "C668896"
 			(at 153.67 113.03 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "R+O"
-			(at 156.21 111.7599 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "BZT52C18"
-			(at 156.21 111.7599 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1962,7 +1848,9 @@
 				)
 			)
 		)
-		(property "LCSC alt" "C668896" (at 153.67 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C467525" (at 153.67 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "MCC" (at 153.67 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "BZT52C18-TP" (at 153.67 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2151,26 +2039,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C41283"
 			(at 128.27 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "TI"
-			(at 139.7 111.7599 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TL431BIDBZR"
-			(at 139.7 111.7599 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2196,6 +2066,8 @@
 			)
 		)
 		(property "LCSC alt" "" (at 128.27 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "TI" (at 128.27 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "TL431BIDBZR" (at 128.27 115.57 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_name "R_Small_1")
@@ -2253,24 +2125,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 125.73 118.1099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF1002T5E"
-			(at 125.73 118.1099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "LCSC" "C25804"
 			(at 125.73 118.1099 0)
 			(effects
@@ -2294,6 +2148,9 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 123.19 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF1002T5E" (at 123.19 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "" (at 123.19 119.38 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")

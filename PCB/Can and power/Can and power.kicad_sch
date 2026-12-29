@@ -5739,26 +5739,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "PTC RESET FUSE 30V 500MA 1210"
+		(property "Description" "PTC RESETTABLE FUSE 30V 0.5A HOLD 125°C 1210"
 			(at 102.87 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Bourns"
-			(at 113.284 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "MF-USHT050KX"
-			(at 114.808 150.622 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5843,6 +5825,8 @@
 				)
 			)
 		)
+		(property "MFT" "Bourns" (at 102.87 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "MF-USHT050KX-2" (at 102.87 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_3_Bridged12")
@@ -6151,26 +6135,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 14POS 1.27MM"
+		(property "Description" "CONN HEADER VERT 2x7 14POS 1.27mm TH"
 			(at 43.18 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Amphenol ICC"
-			(at 51.816 84.074 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "20021111-00014T4LF"
-			(at 56.134 82.296 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6291,6 +6257,8 @@
 				)
 			)
 		)
+		(property "MFT" "Amphenol" (at 43.18 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "20021111-00014T4LF" (at 43.18 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6481,33 +6449,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 236.22 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF2202T5E"
-			(at 236.22 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 236.22 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" ""
 			(at 236.22 121.92 0)
 			(effects
@@ -6526,7 +6467,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C31850"
 			(at 236.22 121.92 0)
 			(effects
 				(font
@@ -6594,6 +6535,8 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 236.22 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF2202T5E" (at 236.22 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -6642,33 +6585,6 @@
 			)
 		)
 		(property "Description" "RES 120kΩ ±1% 100mW 0603"
-			(at 236.22 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 236.22 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF1203T5E"
-			(at 236.22 114.3 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
 			(at 236.22 114.3 0)
 			(effects
 				(font
@@ -6763,6 +6679,8 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 236.22 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF1203T5E" (at 236.22 114.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:FerriteBead")
@@ -6808,25 +6726,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "FERRITE BEAD 120Ω 0805 1LN"
-			(at 153.67 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "MURATA"
-			(at 153.67 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "BLM21PG121SN1D"
+		(property "Description" "FERRITE BEAD 120Ω@100MHz 3A 30mΩ 0805"
 			(at 153.67 161.29 0)
 			(effects
 				(font
@@ -6918,6 +6818,8 @@
 				)
 			)
 		)
+		(property "MFT" "Murata" (at 153.67 161.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "BLM21PG121SN1D" (at 153.67 161.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7087,7 +6989,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/61300811121.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C492407.html"
 			(at 50.8 165.1 0)
 			(effects
 				(font
@@ -7096,7 +6998,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CONN HEADER 8POS 2.54mm SINGLE ROW TH"
+		(property "Description" "CONN HEADER VERT 1x8 8POS 2.54mm TH"
 			(at 50.8 165.1 0)
 			(effects
 				(font
@@ -7105,25 +7007,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "Würth Elektronik"
-			(at 50.8 184.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "61300811121"
-			(at 50.8 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt" "C492407"
+		(property "LCSC alt" ""
 			(at 50.8 189.23 0)
 			(effects
 				(font
@@ -7218,6 +7102,8 @@
 				)
 			)
 		)
+		(property "MFT" "XFCN" (at 50.8 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "PZ254V-11-08P" (at 50.8 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7340,7 +7226,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C19077580"
 			(at 102.87 167.64 90)
 			(effects
 				(font
@@ -7350,24 +7236,6 @@
 			)
 		)
 		(property "LCSC alt" ""
-			(at 102.87 167.64 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "R+O"
-			(at 102.87 167.64 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SMBJ26A"
 			(at 102.87 167.64 90)
 			(effects
 				(font
@@ -7435,6 +7303,8 @@
 				)
 			)
 		)
+		(property "MFT" "R+O" (at 102.87 167.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "SMBJ26A" (at 102.87 167.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7547,29 +7417,13 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CONN HEADER TH 4POS 2mm"
+		(property "Description" "CONN HEADER VERT 1x4 4POS 2.0mm PH TH"
 			(at 152.4 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "JST"
-			(at 152.4 51.562 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" "B4B-PH-K(LF)(SN)"
-			(at 152.4 49.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 			)
 		)
 		(property "LCSC alt" "C131334"
@@ -7655,6 +7509,8 @@
 				)
 			)
 		)
+		(property "MFT" "JST" (at 152.4 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "B4B-PH-K(LF)(SN)" (at 152.4 40.64 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -7702,25 +7558,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 100nF 50V X7R 0603"
-			(at 146.05 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R9BB104"
-			(at 146.05 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "YAGEO"
+		(property "Description" "CAP CER 100nF 50V X7R ±10% 0603"
 			(at 146.05 168.91 0)
 			(effects
 				(font
@@ -7861,26 +7699,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CONN HEADER VERT 14POS 1.27MM"
+		(property "Description" "CONN HEADER VERT 2x7 14POS 1.27mm TH"
 			(at 43.18 97.79 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Amphenol ICC"
-			(at 52.07 109.982 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "20021111-00014T4LF"
-			(at 56.388 107.442 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8001,6 +7821,8 @@
 				)
 			)
 		)
+		(property "MFT" "Amphenol" (at 43.18 97.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "20021111-00014T4LF" (at 43.18 97.79 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:LED_Small")
@@ -8046,34 +7868,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "LED ORANGE WATER CLEAR 0603 SMD"
-			(at 33.02 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Lite-On"
-			(at 33.02 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "LTST-C190KFKT"
-			(at 33.02 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "LED ORANGE 605nm WATER CLEAR 0603"
 			(at 33.02 21.59 0)
 			(effects
 				(font
@@ -8091,7 +7886,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt" "C157740"
+		(property "LCSC alt" ""
 			(at 33.02 21.59 0)
 			(effects
 				(font
@@ -8168,6 +7963,8 @@
 				)
 			)
 		)
+		(property "MFT" "LITEON" (at 33.02 21.59 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "LTST-C190KFKT" (at 33.02 21.59 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small")
@@ -8223,25 +8020,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
-			(at 106.68 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "MDD"
-			(at 106.68 161.29 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SS34"
+		(property "LCSC" "C8678"
 			(at 106.68 161.29 0)
 			(effects
 				(font
@@ -8265,6 +8044,8 @@
 			)
 		)
 		(property "LCSC alt" "" (at 106.68 161.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "MDD" (at 106.68 161.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "SS34" (at 106.68 161.29 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -8452,33 +8233,6 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 45.72 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF1001T5E"
-			(at 45.72 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
-			(at 45.72 21.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" ""
 			(at 45.72 21.59 0)
 			(effects
@@ -8565,6 +8319,8 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 45.72 21.59 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF1001T5E" (at 45.72 21.59 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:+3V3")
@@ -8744,7 +8500,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP ALUM 47uF ±20% 50V SMD 6.3x7.7mm"
+		(property "Description" "CAP ALUM 47uF ±20% 50V 105°C SMD 6.3x7.7mm"
 			(at 125.73 168.91 0)
 			(effects
 				(font
@@ -8753,32 +8509,13 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C72523"
 			(at 128.27 169.6338 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "ROQANG"
-			(at 128.27 170.9038 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RVT1H470M0607"
-			(at 125.73 168.91 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
 				(hide yes)
 			)
 		)
@@ -9107,26 +8844,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CONN HDR 20POS 0.05 GOLD PCB"
+		(property "Description" "CONN SOCKET VERT 2x10 20POS 1.27mm TH GOLD"
 			(at 40.64 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Sullins Connector Solutions"
-			(at 40.64 147.828 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "LPPB102CFFN-RC"
-			(at 42.164 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9265,6 +8984,8 @@
 				)
 			)
 		)
+		(property "MFT" "Sullins" (at 40.64 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "LPPB102CFFN-RC" (at 40.64 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -9311,33 +9032,6 @@
 			)
 		)
 		(property "Description" "RES 1kΩ ±1% 100mW 0603"
-			(at 45.72 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "UNI-ROYAL"
-			(at 45.72 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "0603WAF1001T5E"
-			(at 45.72 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
 			(at 45.72 29.21 0)
 			(effects
 				(font
@@ -9432,6 +9126,8 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 45.72 29.21 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF1001T5E" (at 45.72 29.21 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:LED_Small")
@@ -9477,34 +9173,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "LED ORANGE WATER CLEAR 0603 SMD"
-			(at 33.02 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Lite-On"
-			(at 33.02 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "LTST-C190KFKT"
-			(at 33.02 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "LED ORANGE 605nm WATER CLEAR 0603"
 			(at 33.02 29.21 0)
 			(effects
 				(font
@@ -9522,7 +9191,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt" "C157740"
+		(property "LCSC alt" ""
 			(at 33.02 29.21 0)
 			(effects
 				(font
@@ -9599,6 +9268,8 @@
 				)
 			)
 		)
+		(property "MFT" "LITEON" (at 33.02 29.21 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "LTST-C190KFKT" (at 33.02 29.21 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:+3V3")
