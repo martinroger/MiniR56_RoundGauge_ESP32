@@ -3289,7 +3289,7 @@
 				)
 			)
 		)
-		(property "Value" "TJA1051T-3"
+		(property "Value" "ATA6561"
 			(at 0 3.4 90)
 			(layer "F.Fab")
 			(uuid "3cf103c3-d273-45f3-a12f-fc07f8af6898")
@@ -3300,7 +3300,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "http://www.nxp.com/docs/en/data-sheet/TJA1051.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2929602.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3312,7 +3312,7 @@
 				)
 			)
 		)
-		(property "Description" "CAN FD TRANSCEIVER 5V VCC 3.3V VIO SILENT MODE SOIC-8"
+		(property "Description" "CAN FD TRANSCEIVER 5V VCC 3.3V VIO STANDBY MODE SOIC-8"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3324,7 +3324,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" ""
+		(property "LCSC alt" "C616016"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3336,7 +3336,7 @@
 				)
 			)
 		)
-		(property "MFT_PN" "TJA1051T/3/1J"
+		(property "MFT_PN" "ATA6561-GAQW"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3348,7 +3348,7 @@
 				)
 			)
 		)
-		(property "MFT" "NXP"
+		(property "MFT" "Microchip"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3360,7 +3360,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C38695"
+		(property "LCSC" "C2929602"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6894,7 +6894,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "0R"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "560b62a1-eb1f-4cf1-8f25-87f546b218f1")
@@ -6918,7 +6918,7 @@
 				)
 			)
 		)
-		(property "Description" "RES 10kΩ ±1% 100mW 0603"
+		(property "Description" "RES 0Ω JUMPER 0603"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6944,7 +6944,7 @@
 				)
 			)
 		)
-		(property "MFT_PN" "0603WAF1002T5E"
+		(property "MFT_PN" "0603WAF0000T5E"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6970,7 +6970,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C21189"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
