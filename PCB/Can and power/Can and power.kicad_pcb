@@ -3868,7 +3868,7 @@
 				)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" "50V"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3881,7 +3881,7 @@
 				)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" "X5R"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15576,6 +15576,20 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "7b32968b-8da4-45aa-8331-b61f54a13eb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "LCSC alt" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4fbdeda9-b9a0-4f75-949a-70b2a44c9018")
 			(effects
 				(font
 					(size 1 1)
@@ -33088,7 +33102,7 @@
 		(uuid "304257a0-a4ab-0f43-26c4-1abdd96bb4da")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30009)
+		(priority 30001)
 		(attr
 			(teardrop
 				(type padvia)
@@ -33521,7 +33535,7 @@
 		(uuid "90829a1b-2aac-0fe7-38b6-1ec0fb38fd8f")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30004)
+		(priority 30000)
 		(attr
 			(teardrop
 				(type padvia)
@@ -33570,7 +33584,7 @@
 		(uuid "94b33bb8-6abf-091b-1842-ad277d2cb853")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30010)
+		(priority 30002)
 		(attr
 			(teardrop
 				(type padvia)
