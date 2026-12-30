@@ -9061,7 +9061,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" ""
+		(property "LCSC alt" "C5449000"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

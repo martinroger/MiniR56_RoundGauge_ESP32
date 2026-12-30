@@ -2922,7 +2922,7 @@
 		)
 		(property "MFT" "Samsung Electro-Mechanics" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(property "MFT_PN" "CL31B106KBHNNNE" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C5449000" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small")

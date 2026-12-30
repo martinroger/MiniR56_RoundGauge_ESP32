@@ -17,6 +17,7 @@ Log of part choices for this board, and of the shared order with the VX Dash mic
 | F1 | LUTE 1210L050/48WR (C20617440). Alt: Bourns MF-USHT050KX-2 (30V, 125°C) | 48V rating is above the 42V clamp of D6. Trade-off: rated to 85°C |
 | C5 | Taiyo Yuden C92848, alt C15849 | Better stock, same specs |
 | C6-C8 | Murata 22uF 25V C86816, alt C45783 | Better stock, same specs |
+| C9 | Samsung C89632, alt CCTC TCC1206X7R106K500HT (C5449000) | Primary had no LCSC stock; alt has the same listed specs |
 | D6 | MDD SMBJ26A C123820, alt C19077580 | Better stock, same specs |
 | J7 | JST C131334, alt C265289 | Cheaper, same specs |
 | J3, J4 | Build with the stocked DEALON DW127R-22-14-23 (C2935955) | Exact Amphenol part had no LCSC stock. 1mm spacer instead of 2.5mm; Martin confirmed no assembly issue |
