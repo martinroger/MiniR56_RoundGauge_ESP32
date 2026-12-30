@@ -1955,7 +1955,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 16V"
+		(property "Value" "22uF 25V"
 			(at 224.79 85.0962 0)
 			(effects
 				(font
@@ -1973,7 +1973,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 222.25 83.82 0)
 			(effects
 				(font
@@ -1982,8 +1982,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 222.25 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C86816"
+			(at 224.79 82.5562 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2005,6 +2014,9 @@
 				)
 			)
 		)
+		(property "MFT" "Murata" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "GRM21BR61E226ME44L" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C45783" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:LMR16010PDDAR")
@@ -2050,26 +2062,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "60V, 1A Step-Down Converter With 40μA IQ"
+		(property "Description" "BUCK CONVERTER 4.3-60V IN 1A 40uA IQ SO-PowerPAD-8"
 			(at 121.92 102.108 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "LMR16010PDDAR"
-			(at 134.874 94.234 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "TI"
-			(at 111.506 92.456 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2121,6 +2115,9 @@
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 118.11 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "TI" (at 118.11 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "LMR16010PDDAR" (at 118.11 78.74 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2300,34 +2297,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V X7R 0603"
-			(at 142.24 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "YAGEO"
-			(at 142.24 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R7BB104"
-			(at 142.24 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "CAP CER 100nF 16V X7R ±10% 0603"
 			(at 142.24 69.85 0)
 			(effects
 				(font
@@ -2337,15 +2307,6 @@
 			)
 		)
 		(property "Package" ""
-			(at 142.24 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C108079"
 			(at 142.24 69.85 0)
 			(effects
 				(font
@@ -2422,6 +2383,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R7BB104" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C66501" (at 142.24 69.85 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2600,34 +2564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "RES 43K OHM 1% 1/10W 0603"
-			(at 245.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "YAGEO"
-			(at 245.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0743KL"
-			(at 245.11 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "RES 43kΩ ±1% 100mW 0603"
 			(at 245.11 82.55 0)
 			(effects
 				(font
@@ -2645,7 +2582,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." ""
+		(property "LCSC alt" "C137719"
 			(at 245.11 82.55 0)
 			(effects
 				(font
@@ -2654,7 +2591,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C23172"
 			(at 245.11 82.55 0)
 			(effects
 				(font
@@ -2722,6 +2659,8 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 245.11 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF4302T5E" (at 245.11 82.55 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -2769,7 +2708,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 50V X7R 0603"
+		(property "Description" "CAP CER 100nF 50V X7R ±10% 0603"
 			(at 55.88 90.17 0)
 			(effects
 				(font
@@ -2778,34 +2717,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KB8NNWC"
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Samsung"
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C16194176"
-			(at 55.88 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C16194176"
+		(property "LCSC" "C14663"
 			(at 55.88 90.17 0)
 			(effects
 				(font
@@ -2873,6 +2785,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 55.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R9BB104" (at 55.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C16194176" (at 55.88 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -2919,34 +2834,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 10UF 50V X7R 1206"
-			(at 83.82 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 83.82 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" ""
-			(at 83.82 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "CAP CER 10uF 50V X7R ±10% 1206"
 			(at 83.82 90.17 0)
 			(effects
 				(font
@@ -2964,16 +2852,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." ""
-			(at 83.82 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" ""
+		(property "LCSC" "C89632"
 			(at 83.82 90.17 0)
 			(effects
 				(font
@@ -3041,6 +2920,9 @@
 				)
 			)
 		)
+		(property "MFT" "Samsung Electro-Mechanics" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CL31B106KBHNNNE" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C5449000" (at 83.82 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:D_Schottky_Small")
@@ -3088,8 +2970,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "DIODE SCHOTTKY 60V SMA(DO-214AC)"
+		(property "Description" "DIODE SCHOTTKY 60V 2A SMA(DO-214AC)"
 			(at 153.67 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C7420363"
+			(at 156.21 79.7559 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3111,6 +3002,9 @@
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 153.67 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "R+O" (at 153.67 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "SS26" (at 153.67 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3289,34 +3183,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "RES 7.5K OHM 1% 1/10W 0603"
-			(at 245.11 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "YAGEO"
-			(at 245.11 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "RC0603FR-077K5L"
-			(at 245.11 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "RES 7.5kΩ ±1% 100mW 0603"
 			(at 245.11 96.52 0)
 			(effects
 				(font
@@ -3334,7 +3201,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." ""
+		(property "LCSC alt" "C114634"
 			(at 245.11 96.52 0)
 			(effects
 				(font
@@ -3343,7 +3210,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C23234"
 			(at 245.11 96.52 0)
 			(effects
 				(font
@@ -3411,6 +3278,8 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 245.11 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF7501T5E" (at 245.11 96.52 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -3457,7 +3326,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 1UF 50V X5R 0603"
+		(property "Description" "CAP CER 1uF 50V X5R ±10% 0603"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3466,7 +3335,7 @@
 				(hide yes)
 			)
 		)
-		(property "Voltage" "25V"
+		(property "Voltage" "50V"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3475,7 +3344,7 @@
 				(hide yes)
 			)
 		)
-		(property "Dielectric" "X7R"
+		(property "Dielectric" "X5R"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3485,33 +3354,6 @@
 			)
 		)
 		(property "Tolerance" "10%"
-			(at 69.85 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Taiyo Yuden"
-			(at 69.85 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "UMK107BJ105KA-T"
-			(at 69.85 90.17 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C15849"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3588,6 +3430,9 @@
 				)
 			)
 		)
+		(property "MFT" "Taiyo Yuden" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "UMK107BJ105KA-T" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C15849" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3806,7 +3651,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 16V"
+		(property "Value" "22uF 25V"
 			(at 210.82 85.0962 0)
 			(effects
 				(font
@@ -3824,7 +3669,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 208.28 83.82 0)
 			(effects
 				(font
@@ -3833,8 +3678,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 208.28 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C86816"
+			(at 210.82 82.5562 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3856,6 +3710,9 @@
 				)
 			)
 		)
+		(property "MFT" "Murata" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "GRM21BR61E226ME44L" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C45783" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -3876,7 +3733,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF 16V"
+		(property "Value" "22uF 25V"
 			(at 195.58 85.0962 0)
 			(effects
 				(font
@@ -3894,7 +3751,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 193.04 83.82 0)
 			(effects
 				(font
@@ -3903,8 +3760,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "CAP CER 22uF 25V X5R ±20% 0805"
 			(at 193.04 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C86816"
+			(at 195.58 82.5562 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3919,13 +3785,16 @@
 			(uuid "1903dd93-4230-4a8a-b294-79985455f7c8")
 		)
 		(instances
-			(project ""
+			(project "Can and power"
 				(path "/81a7cfcd-072f-485b-9296-819a4dd752de/08be56a3-d518-4fe9-9ee2-7d0676f84726"
 					(reference "C6")
 					(unit 1)
 				)
 			)
 		)
+		(property "MFT" "Murata" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "GRM21BR61E226ME44L" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C45783" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:SRN6045TA-150M")
@@ -3945,7 +3814,7 @@
 				)
 			)
 		)
-		(property "Value" "SRN6045TA-150M"
+		(property "Value" "15uH 2.8A"
 			(at 172.72 69.85 0)
 			(effects
 				(font
@@ -3973,7 +3842,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "BOURNS - SRN6045TA-150M - INDUCTOR, AEC-Q200, 15UH, 2.8A, 20%"
+		(property "Description" "FIXED IND 15uH ±20% 2.8A 71mΩ SMD 6x6mm"
 			(at 179.07 77.47 0)
 			(effects
 				(font
@@ -3985,26 +3854,6 @@
 		)
 		(property "Height" "4.5"
 			(at 179.07 80.01 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "Bourns"
-			(at 179.07 82.55 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "SRN6045TA-150M"
-			(at 179.07 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4053,15 +3902,6 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" ""
-			(at 162.56 73.66 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" ""
 			(at 162.56 73.66 0)
 			(effects
@@ -4071,7 +3911,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt." "C1330797"
+		(property "LCSC alt" ""
 			(at 162.56 73.66 0)
 			(effects
 				(font
@@ -4148,6 +3988,8 @@
 				)
 			)
 		)
+		(property "MFT" "Bourns" (at 162.56 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "SRN6045TA-150M" (at 162.56 73.66 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -4168,7 +4010,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "34k8"
+		(property "Value" "39k"
 			(at 105.41 96.5199 0)
 			(effects
 				(font
@@ -4195,8 +4037,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RES 39kΩ ±1% 100mW 0603"
 			(at 102.87 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23153"
+			(at 105.41 93.9799 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4218,5 +4069,8 @@
 				)
 			)
 		)
+		(property "LCSC alt" "C163424" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "UNI-ROYAL" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF3902T5E" (at 102.87 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 )

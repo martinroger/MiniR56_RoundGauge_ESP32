@@ -1314,34 +1314,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V X7R 0603"
-			(at 93.98 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "YAGEO"
-			(at 93.98 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R7BB104"
-			(at 93.98 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "CAP CER 100nF 16V X7R ±10% 0603"
 			(at 93.98 110.49 0)
 			(effects
 				(font
@@ -1351,15 +1324,6 @@
 			)
 		)
 		(property "Package" ""
-			(at 93.98 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C108079"
 			(at 93.98 110.49 0)
 			(effects
 				(font
@@ -1436,6 +1400,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 93.98 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R7BB104" (at 93.98 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C66501" (at 93.98 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Interface_CAN_LIN:TJA1051T-3")
@@ -1456,7 +1423,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TJA1051T-3"
+		(property "Value" "ATA6561"
 			(at 153.2733 102.87 0)
 			(effects
 				(font
@@ -1475,7 +1442,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "http://www.nxp.com/docs/en/data-sheet/TJA1051.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C2929602.html"
 			(at 151.13 113.03 0)
 			(effects
 				(font
@@ -1484,8 +1451,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "High-Speed CAN Transceiver, separate VIO, silent mode, SOIC-8"
+		(property "Description" "CAN FD TRANSCEIVER 5V VCC 3.3V VIO STANDBY MODE SOIC-8"
 			(at 151.13 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2929602"
+			(at 153.2733 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1518,13 +1494,16 @@
 			(uuid "52491a55-cee4-4160-a924-b62cf868895b")
 		)
 		(instances
-			(project ""
+			(project "Can and power"
 				(path "/81a7cfcd-072f-485b-9296-819a4dd752de/729c5826-5243-48e8-9fe6-146704d1d268"
 					(reference "U1")
 					(unit 1)
 				)
 			)
 		)
+		(property "LCSC alt" "C616016" (at 151.13 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Microchip" (at 151.13 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "ATA6561-GAQW" (at 151.13 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:R_Small")
@@ -1545,7 +1524,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "0R"
 			(at 135.89 126.9999 0)
 			(effects
 				(font
@@ -1572,8 +1551,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RES 0Ω JUMPER 0603"
 			(at 133.35 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C21189"
+			(at 135.89 124.4599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1588,13 +1576,16 @@
 			(uuid "23a86167-6880-43f0-9e20-f626bebab960")
 		)
 		(instances
-			(project ""
+			(project "Can and power"
 				(path "/81a7cfcd-072f-485b-9296-819a4dd752de/729c5826-5243-48e8-9fe6-146704d1d268"
 					(reference "R2")
 					(unit 1)
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 133.35 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF0000T5E" (at 133.35 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "" (at 133.35 125.73 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1708,34 +1699,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "CAP CER 0.1UF 16V X7R 0603"
-			(at 74.93 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Name" "YAGEO"
-			(at 74.93 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CC0603KRX7R7BB104"
-			(at 74.93 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "MPN" ""
+		(property "Description" "CAP CER 100nF 16V X7R ±10% 0603"
 			(at 74.93 110.49 0)
 			(effects
 				(font
@@ -1745,15 +1709,6 @@
 			)
 		)
 		(property "Package" ""
-			(at 74.93 110.49 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC alt." "C108079"
 			(at 74.93 110.49 0)
 			(effects
 				(font
@@ -1830,6 +1785,9 @@
 				)
 			)
 		)
+		(property "MFT" "YAGEO" (at 74.93 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "CC0603KRX7R7BB104" (at 74.93 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C66501" (at 74.93 110.49 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2009,8 +1967,17 @@
 				(hide yes)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "RES 10kΩ ±1% 100mW 0603"
 			(at 134.62 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 137.16 99.0599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2032,6 +1999,9 @@
 				)
 			)
 		)
+		(property "MFT" "UNI-ROYAL" (at 134.62 100.33 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "0603WAF1002T5E" (at 134.62 100.33 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "" (at 134.62 100.33 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Power_Protection:SZNUP2105L")
@@ -2080,7 +2050,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "ESD DIODE 24VWM 44VC SOT-23"
+		(property "Description" "ESD DIODE DUAL BIDIR CAN BUS 24VWM 44VC 350W SOT-23"
 			(at 204.47 130.81 0)
 			(effects
 				(font
@@ -2108,13 +2078,16 @@
 			(uuid "d198bb51-343a-4bf9-8c7f-b64f192554c9")
 		)
 		(instances
-			(project ""
+			(project "Can and power"
 				(path "/81a7cfcd-072f-485b-9296-819a4dd752de/729c5826-5243-48e8-9fe6-146704d1d268"
 					(reference "D1")
 					(unit 1)
 				)
 			)
 		)
+		(property "LCSC alt" "" (at 204.47 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "onsemi" (at 204.47 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "SZNUP2105LT1G" (at 204.47 130.81 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
