@@ -2667,7 +2667,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C265289.pdf?spm=wm.fly.bg.1.pdf___wm.ssy.ml.0-0-0.ent&lcsc_vid=RAdcUQIHEwRdBlMATwJdUVJeFlVXBF1eTwUNBVJUFFgxVlNeQlBZU11TT1RdUjsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C131334.html"
 			(at -3 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2693,7 +2693,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" "C131334"
+		(property "LCSC alt" "C265289"
 			(at -3 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2706,7 +2706,7 @@
 				)
 			)
 		)
-		(property "MFT_PN" "B4B-PH-K(LF)(SN)"
+		(property "MFT_PN" "B4B-PH-K-S(LF)(SN)"
 			(at -3 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2732,7 +2732,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C265289"
+		(property "LCSC" "C131334"
 			(at -3 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3829,7 +3829,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" "C92848"
+		(property "LCSC alt" "C15849"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3842,7 +3842,7 @@
 				)
 			)
 		)
-		(property "MFT_PN" "CL10A105KB8NNNC"
+		(property "MFT_PN" "UMK107BJ105KA-T"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3855,7 +3855,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung Electro-Mechanics"
+		(property "MFT" "Taiyo Yuden"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3907,7 +3907,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C92848"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4467,7 +4467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4493,7 +4493,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" "C86816"
+		(property "LCSC alt" "C45783"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4506,7 +4506,7 @@
 				)
 			)
 		)
-		(property "MFT_PN" "CL21A226MAQNNNE"
+		(property "MFT_PN" "GRM21BR61E226ME44L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4519,7 +4519,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung Electro-Mechanics"
+		(property "MFT" "Murata"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4532,7 +4532,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5033,7 +5033,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5059,7 +5059,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" "C86816"
+		(property "LCSC alt" "C45783"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5072,7 +5072,7 @@
 				)
 			)
 		)
-		(property "MFT_PN" "CL21A226MAQNNNE"
+		(property "MFT_PN" "GRM21BR61E226ME44L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5085,7 +5085,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung Electro-Mechanics"
+		(property "MFT" "Murata"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5098,7 +5098,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5251,7 +5251,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/C135062.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C123820.html"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5277,7 +5277,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" ""
+		(property "LCSC alt" "C19077580"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5303,7 +5303,7 @@
 				)
 			)
 		)
-		(property "MFT" "R+O"
+		(property "MFT" "MDD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5316,7 +5316,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19077580"
+		(property "LCSC" "C123820"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6178,7 +6178,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6204,7 +6204,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" "C86816"
+		(property "LCSC alt" "C45783"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6217,7 +6217,7 @@
 				)
 			)
 		)
-		(property "MFT_PN" "CL21A226MAQNNNE"
+		(property "MFT_PN" "GRM21BR61E226ME44L"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6230,7 +6230,7 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung Electro-Mechanics"
+		(property "MFT" "Murata"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6243,7 +6243,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

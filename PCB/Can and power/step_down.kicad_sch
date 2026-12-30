@@ -1973,7 +1973,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 222.25 83.82 0)
 			(effects
 				(font
@@ -1991,7 +1991,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 224.79 82.5562 0)
 			(effects
 				(font
@@ -2014,9 +2014,9 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung Electro-Mechanics" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MFT_PN" "CL21A226MAQNNNE" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C86816" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Murata" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "GRM21BR61E226ME44L" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C45783" (at 222.25 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:LMR16010PDDAR")
@@ -3362,7 +3362,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" "C92848"
 			(at 69.85 90.17 0)
 			(effects
 				(font
@@ -3430,9 +3430,9 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung Electro-Mechanics" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MFT_PN" "CL10A105KB8NNNC" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C92848" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Taiyo Yuden" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "UMK107BJ105KA-T" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C15849" (at 69.85 90.17 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3669,7 +3669,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 208.28 83.82 0)
 			(effects
 				(font
@@ -3687,7 +3687,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 210.82 82.5562 0)
 			(effects
 				(font
@@ -3710,9 +3710,9 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung Electro-Mechanics" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MFT_PN" "CL21A226MAQNNNE" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C86816" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Murata" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "GRM21BR61E226ME44L" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C45783" (at 208.28 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -3751,7 +3751,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C86816.html"
 			(at 193.04 83.82 0)
 			(effects
 				(font
@@ -3769,7 +3769,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C45783"
+		(property "LCSC" "C86816"
 			(at 195.58 82.5562 0)
 			(effects
 				(font
@@ -3792,9 +3792,9 @@
 				)
 			)
 		)
-		(property "MFT" "Samsung Electro-Mechanics" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MFT_PN" "CL21A226MAQNNNE" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "LCSC alt" "C86816" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "Murata" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "GRM21BR61E226ME44L" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "LCSC alt" "C45783" (at 193.04 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Symbols:SRN6045TA-150M")
