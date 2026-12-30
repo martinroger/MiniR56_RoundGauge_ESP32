@@ -5711,7 +5711,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "30V 500mA 2.5A-100ms"
+		(property "Value" "48V 500mA hold"
 			(at 105.41 148.5899 0)
 			(effects
 				(font
@@ -5730,7 +5730,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/mf-usht.pdf?sfvrsn=99f06af6_26"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C20617440.html"
 			(at 102.87 147.32 0)
 			(effects
 				(font
@@ -5739,7 +5739,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "PTC RESETTABLE FUSE 30V 0.5A HOLD 125°C 1210"
+		(property "Description" "PTC RESETTABLE FUSE 48V 0.5A HOLD 1A TRIP 85°C 1210"
 			(at 102.87 147.32 0)
 			(effects
 				(font
@@ -5748,7 +5748,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC alt" ""
+		(property "LCSC alt" "C3760720"
 			(at 102.87 147.32 0)
 			(effects
 				(font
@@ -5757,7 +5757,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C3760720"
+		(property "LCSC" "C20617440"
 			(at 102.87 147.32 0)
 			(effects
 				(font
@@ -5825,8 +5825,8 @@
 				)
 			)
 		)
-		(property "MFT" "Bourns" (at 102.87 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "MFT_PN" "MF-USHT050KX-2" (at 102.87 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT" "LUTE" (at 102.87 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MFT_PN" "1210L050/48WR" (at 102.87 147.32 0) (effects (font (size 1.27 1.27)) (hide yes)))
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_3_Bridged12")

@@ -1979,7 +1979,7 @@
 				)
 			)
 		)
-		(property "Value" "30V 500mA 2.5A-100ms"
+		(property "Value" "48V 500mA hold"
 			(at 0 2.28 90)
 			(layer "F.Fab")
 			(uuid "f7113a85-37e3-4dd5-ab03-b9fc23d53655")
@@ -1990,7 +1990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/mf-usht.pdf?sfvrsn=99f06af6_26"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C20617440.html"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2003,7 +2003,7 @@
 				)
 			)
 		)
-		(property "Description" "PTC RESETTABLE FUSE 30V 0.5A HOLD 125°C 1210"
+		(property "Description" "PTC RESETTABLE FUSE 48V 0.5A HOLD 1A TRIP 85°C 1210"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2016,7 +2016,7 @@
 				)
 			)
 		)
-		(property "LCSC alt" ""
+		(property "LCSC alt" "C3760720"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2029,7 +2029,7 @@
 				)
 			)
 		)
-		(property "MFT_PN" "MF-USHT050KX-2"
+		(property "MFT_PN" "1210L050/48WR"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2042,7 +2042,7 @@
 				)
 			)
 		)
-		(property "MFT" "Bourns"
+		(property "MFT" "LUTE"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2055,7 +2055,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C3760720"
+		(property "LCSC" "C20617440"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
